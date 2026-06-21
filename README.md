@@ -98,3 +98,7 @@ claude mcp add kaiten \
 2. `kaiten_list_boards` → выбрать доску
 3. `kaiten_get_board` → узнать `column_id` / `lane_id`
 4. `kaiten_create_card` / `kaiten_search_cards` / `kaiten_move_card`
+
+## Лицензия
+
+[MIT](LICENSE) © 2026 Denis Zakharov
